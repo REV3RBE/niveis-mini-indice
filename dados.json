@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-02T06:29:55",
+  "coletadoEm": "2026-12-03T10:54:07",
   "win": {
     "fonte": "B3",
     "simbolo": "WINZ26",
@@ -14,16 +14,16 @@
     "fonte": "Yahoo Finance",
     "titulo": "E-Mini S&P 500 Dec 26",
     "url": "https://finance.yahoo.com/quote/ES=F",
-    "ultimo": 7400.75,
-    "variacaoPct": -0.2,
-    "horaSite": "02/12 06:19"
+    "ultimo": 7346.25,
+    "variacaoPct": -0.92,
+    "horaSite": "03/12 10:44"
   },
   "vix": {
     "fonte": "CNBC",
     "titulo": "VIX Futuro VXZ26 (venc. 2026-12-16)",
     "url": "https://www.cnbc.com/quotes/@VX.1",
-    "ultimo": 19.7,
-    "variacaoPct": 0.52,
-    "horaSite": "4:19 AM EST"
+    "ultimo": 20.0,
+    "variacaoPct": 5.43,
+    "horaSite": "8:43 AM EST"
   }
 }
