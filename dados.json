@@ -1,29 +1,29 @@
 {
-  "coletadoEm": "2026-12-04T16:55:10",
+  "coletadoEm": "2026-12-05T16:32:43",
   "win": {
     "fonte": "B3",
     "simbolo": "WINZ26",
     "vencimento": "2026-12-16",
-    "fechamento": 175060.0,
-    "dataPregao": "2026-12-01",
+    "fechamento": 170965.0,
+    "dataPregao": "2026-12-04",
     "horaUltimoCandle": "18:31:00",
-    "ajuste": 175386.0,
+    "ajuste": 170810.0,
     "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/"
   },
   "sp": {
     "fonte": "Yahoo Finance",
     "titulo": "E-Mini S&P 500 Dec 26",
     "url": "https://finance.yahoo.com/quote/ES=F",
-    "ultimo": 7315.5,
-    "variacaoPct": -1.35,
-    "horaSite": "04/12 16:45"
+    "ultimo": 7305.0,
+    "variacaoPct": -1.49,
+    "horaSite": "04/12 18:59"
   },
   "vix": {
     "fonte": "CNBC",
     "titulo": "VIX Futuro VXZ26 (venc. 2026-12-16)",
     "url": "https://www.cnbc.com/quotes/@VX.1",
-    "ultimo": 20.06,
-    "variacaoPct": 5.23,
-    "horaSite": "2:45 PM EST"
+    "ultimo": 20.71,
+    "variacaoPct": 8.64,
+    "horaSite": "ajuste de 2026-12-04"
   }
 }
