@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-16T02:15:36",
+  "coletadoEm": "2026-12-17T14:20:57",
   "win": {
     "fonte": "B3",
     "simbolo": "WING27",
@@ -14,16 +14,16 @@
     "fonte": "Yahoo Finance",
     "titulo": "E-Mini S&P 500 Dec 26",
     "url": "https://finance.yahoo.com/quote/ES=F",
-    "ultimo": 7006.25,
-    "variacaoPct": 0.67,
-    "horaSite": "16/12 01:59"
+    "ultimo": 7231.75,
+    "variacaoPct": 2.83,
+    "horaSite": "17/12 14:10"
   },
   "vix": {
     "fonte": "CNBC",
     "titulo": "VIX Futuro VXF27 (venc. 2027-01-20)",
     "url": "https://www.cnbc.com/quotes/@VX.1",
-    "ultimo": 23.65,
-    "variacaoPct": -0.42,
-    "horaSite": "12:04 AM EST"
+    "ultimo": 21.21,
+    "variacaoPct": -7.07,
+    "horaSite": "12:10 PM EST"
   }
 }
