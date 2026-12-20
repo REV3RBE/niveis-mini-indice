@@ -1,13 +1,13 @@
 {
-  "coletadoEm": "2026-12-19T13:04:15",
+  "coletadoEm": "2026-12-20T13:21:45",
   "win": {
     "fonte": "B3",
     "simbolo": "WING27",
     "vencimento": "2027-02-17",
-    "fechamento": 165720.0,
-    "dataPregao": "2026-12-15",
+    "fechamento": 168005.0,
+    "dataPregao": "2026-12-18",
     "horaUltimoCandle": "18:31:00",
-    "ajuste": 165837.0,
+    "ajuste": 167891.0,
     "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/"
   },
   "sp": {
