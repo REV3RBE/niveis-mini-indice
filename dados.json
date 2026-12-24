@@ -1,29 +1,29 @@
 {
-  "coletadoEm": "2026-12-23T15:14:55",
+  "coletadoEm": "2026-12-24T14:56:57",
   "win": {
     "fonte": "B3",
     "simbolo": "WING27",
     "vencimento": "2027-02-17",
-    "fechamento": 168005.0,
-    "dataPregao": "2026-12-18",
+    "fechamento": 169820.0,
+    "dataPregao": "2026-12-23",
     "horaUltimoCandle": "18:31:00",
-    "ajuste": 167891.0,
+    "ajuste": 169707.0,
     "url": "https://www.b3.com.br/pt_br/market-data-e-indices/servicos-de-dados/market-data/cotacoes/"
   },
   "sp": {
     "fonte": "Yahoo Finance",
     "titulo": "E-Mini S&P 500 Mar 27",
     "url": "https://finance.yahoo.com/quote/ES=F",
-    "ultimo": 7412.75,
-    "variacaoPct": 0.4,
-    "horaSite": "23/12 15:04"
+    "ultimo": 7487.25,
+    "variacaoPct": 0.62,
+    "horaSite": "24/12 14:46"
   },
   "vix": {
     "fonte": "CNBC",
     "titulo": "VIX Futuro VXF27 (venc. 2027-01-20)",
     "url": "https://www.cnbc.com/quotes/@VX.1",
-    "ultimo": 19.2,
-    "variacaoPct": -1.33,
-    "horaSite": "1:03 PM EST"
+    "ultimo": 18.75,
+    "variacaoPct": -1.34,
+    "horaSite": "12:46 PM EST"
   }
 }
