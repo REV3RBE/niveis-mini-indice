@@ -1,5 +1,5 @@
 {
-  "coletadoEm": "2026-12-26T13:59:15",
+  "coletadoEm": "2026-12-27T14:31:00",
   "win": {
     "fonte": "B3",
     "simbolo": "WING27",
@@ -14,8 +14,8 @@
     "fonte": "Yahoo Finance",
     "titulo": "E-Mini S&P 500 Mar 27",
     "url": "https://finance.yahoo.com/quote/ES=F",
-    "ultimo": 7494.25,
-    "variacaoPct": 0.71,
+    "ultimo": 7490.25,
+    "variacaoPct": -0.05,
     "horaSite": "24/12 15:14"
   },
   "vix": {
